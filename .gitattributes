@@ -1,1 +1,3 @@
+# 將repo, git檔案轉為LF模式 -- 換行使用\n, Linux / macOS 的格式
+# 文字檔存進 repo 時統一轉成 LF,文字檔 checkout 到電腦上時也用 LF
 * text=auto eol=lf
