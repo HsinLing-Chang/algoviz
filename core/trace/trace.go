@@ -7,7 +7,7 @@ const FormatVersion = 1
 
 // Step is a single event recorded during a simulation.
 type Step struct {
-	Type string `json:"type"`
+	Type string `json:type`
 	Data any    `json:"data"`
 	Note string `json:"note"`
 }
